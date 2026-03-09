@@ -1,0 +1,31 @@
+[user]
+	email = pa.laforcade@gmail.com
+	name = Pierre-Amaury Laforcade
+[alias]
+	co = checkout
+	cm = commit -m
+	cb = checkout -b
+	ca = commit --amend
+	cf = commit --no-verify -m "Test"
+	ap = add -p
+	uc = reset HEAD^
+	rco = rebase --continue
+	rab = rebase --abort
+	rsk = rebase --skip
+	st = status
+	pu = push
+	pf = push -f
+[push]
+	default = current
+[core]
+	editor = vim
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[merge]
+	tool = vimdiff
+	conflictstyle = diff3
+[mergetool]
+	prompt = false
