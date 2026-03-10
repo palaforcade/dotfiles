@@ -18,6 +18,7 @@ source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 # Tools
 eval "$(zoxide init zsh)"
 eval "$(fnm env --use-on-cd)"
+eval "$(fzf --zsh)"
 eval "$(starship init zsh)"
 
 # Aliases
