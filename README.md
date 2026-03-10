@@ -6,12 +6,14 @@ My macOS configuration files, managed with [GNU Stow](https://www.gnu.org/softwa
 
 ```
 dotfiles/
-├── git/          # Git configuration
+├── git/              # Git configuration
 │   └── .gitconfig
-├── tmux/         # tmux configuration
+├── starship/         # Starship prompt
+│   └── .config/
+│       └── starship.toml
+├── tmux/             # tmux configuration
 │   └── .tmux.conf
-└── zsh/          # Zsh configuration
-    ├── .p10k.zsh
+└── zsh/              # Zsh configuration
     ├── .zprofile
     ├── .zshenv
     └── .zshrc
@@ -27,7 +29,7 @@ cd ~/GitHub/dotfiles
 ./install.sh
 ```
 
-This installs Stow (if needed) and symlinks all configs to your home directory.
+This installs dependencies (Stow, Starship, zsh plugins) and symlinks all configs to your home directory.
 
 ## Usage
 

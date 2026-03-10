@@ -9,11 +9,9 @@ if ! command -v brew &>/dev/null; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 fi
 
-# Install stow if not present
-if ! command -v stow &>/dev/null; then
-  echo "Installing GNU Stow..."
-  brew install stow
-fi
+# Install dependencies
+echo "Installing dependencies..."
+brew install stow starship zsh-autosuggestions zsh-syntax-highlighting zsh-completions
 
 # Stow each package
 cd "$DOTFILES_DIR"
