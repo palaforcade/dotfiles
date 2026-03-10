@@ -24,6 +24,7 @@ eval "$(starship init zsh)"
 # Aliases
 alias vim="nvim"
 alias zchat="$HOME/GitHub/zchat/zchat"
+alias cdf='cd "$(find . -type d | fzf)"'
 
 # Override tmux to attach to existing session instead of creating a new one
 tmux() {
