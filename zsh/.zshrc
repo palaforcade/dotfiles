@@ -34,3 +34,6 @@ tmux() {
     command tmux "$@"
   fi
 }
+
+# Direnv config
+eval "$(direnv hook zsh)"

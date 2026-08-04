@@ -19,6 +19,7 @@
 	default = current
 [core]
 	editor = vim
+  pager = delta
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
@@ -26,6 +27,15 @@
 	required = true
 [merge]
 	tool = vimdiff
-	conflictstyle = diff3
+	conflictstyle = zdiff3
 [mergetool]
 	prompt = false
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true    # gn/gp to jump between diffs
+    side-by-side = true
+    line-numbers = true
+
